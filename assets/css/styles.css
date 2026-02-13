@@ -1,0 +1,81 @@
+*,
+::before,
+::after {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+/* Common */
+:root {
+	/* Primary */
+	--primary-font: "Quicksand", sans-serif;
+
+	--primary-bg-color-1: #141b3e;
+	--primary-bg-color-2: #1d2657;
+	--primary-bg-color-3: #29367c;
+	--primary-bg-color-4: #545e96;
+	--primary-bg-color-5: #949bbe;
+	--primary-bg-color-6: #d4d7e5;
+
+	/* Secondary */
+	--secondary-color: ;
+	--secondary-font: ;
+	--secondary-bg-color: ;
+
+	/* Other */
+	--green-color: #64a759;
+	--blue-color: #66a8e4;
+	--orange-color: #ec9617;
+}
+
+html {
+	font-size: 62.5%;
+	font-family: var(--primary-font);
+}
+
+body {
+	font-size: 1.6rem;
+	color: #000;
+}
+
+.main-content {
+	width: 153.5rem;
+	margin-left: auto;
+	margin-right: auto;
+	background: #777;
+}
+
+.box-wrapper {
+	display: flex;
+	gap: 2rem;
+}
+
+.box {
+	width: 150px;
+	height: 150px;
+}
+
+.box:first-child {
+	background: var(--primary-bg-color-1);
+}
+
+.box:nth-child(2) {
+	background: var(--primary-bg-color-2);
+}
+
+.box:nth-child(3) {
+	background: var(--primary-bg-color-3);
+}
+
+.box:nth-child(4) {
+	background: var(--primary-bg-color-4);
+}
+
+.box:nth-child(5) {
+	background: var(--primary-bg-color-5);
+}
+
+.box:last-child {
+	background: var(--primary-bg-color-6);
+}
